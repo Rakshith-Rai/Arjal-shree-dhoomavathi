@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARJAL - Shree Dhoomavathi Daivasthana</title>
+
+    <meta name="description" content="Arjal Shree Dhoomavathi Daivasthana, Punar Prathishta Invitation and Details.">
+    <meta name="theme-color" content="#2b0404">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Cinzel for epic golden headers, Outfit for clean reading -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800;900&family=Outfit:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- GSAP for Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Background Effects -->
+    <div class="bg-vfx"></div>
+    <div class="stars"></div>
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- ====== UNIFIED NAVIGATION ====== -->
+    <nav class="navbar relative-z">
+        <div class="nav-container">
+            <button class="hamburger"><span></span><span></span><span></span></button>
+
+
+            <ul class="nav-links" id="main-nav">
+                <li><a href="#hero" class="nav-link"><span data-en="Home" data-kn="ಮುಖಪುಟ" data-ml="ഹോം">Home</span></a>
+                </li>
+                <li><a href="#history" class="nav-link"><span data-en="History" data-kn="ಇತಿಹಾಸ"
+                            data-ml="ചരിത്രം">History</span></a></li>
+                <li><a href="#schedule" class="nav-link"><span data-en="Schedule" data-kn="ಕಾರ್ಯಕ್ರಮ"
+                            data-ml="പരിപാടികൾ">Schedule</span></a></li>
+                <li><a href="#gallery" class="nav-link"><span data-en="Gallery" data-kn="ಚಿತ್ರಸಂಪುಟ"
+                            data-ml="ചിത്രശാല">Gallery</span></a>
+                </li>
+
+            </ul>
+
+            <button class="lang-btn" id="lang-btn">
+                <i class="fa-solid fa-language"></i> <span id="current-lang-text">English</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ====== UNIFIED HERO SECTION ====== -->
+    <section id="hero" class="hero-section relative-z pt-nav">
+        <!-- Unified Branding: Text over the Shield -->
+        <div class="hero-branding-unit reveal-anim">
+            <div class="logo-stack">
+                <div class="shield-backdrop">
+                    <img src="assets/cleanlogowithouttext.png" alt="Arjal Shield" class="main-shield">
+                </div>
+                <div class="text-overlay">
+                    <h1 class="main-title-3d" data-en="ARJAL" data-kn="ಅರ್ಜಾಲು" data-ml="അർജാൽ">ARJAL</h1>
+                    <h4 class="hero-daiva-name" data-en="SHREE DHOOMAVATHI" data-kn="ಶ್ರೀ ಧೂಮಾವತಿ"
+                        data-ml="ശ്രീ ധൂമാവതി">SHREE DHOOMAVATHI
+                    </h4>
+                    <div class="punar-wrap">
+                        <span class="punar-text" data-en="PUNAR PRATHISHTA" data-kn="ಪುನರ್ ಪ್ರತಿಷ್ಠಾ"
+                            data-ml="പുനഃപ്രതിഷ്ഠ">PUNAR
+                            PRATHISHTA</span>
+                    </div>
+                </div>
+                <!-- Om Symbols integrated with logo unit -->
+                <div class="om-symbol left">ॐ</div>
+                <div class="om-symbol right">ॐ</div>
+            </div>
+
+            <!-- Event Details below the Unified Logo -->
+            <div class="event-info-premium mt-4">
+                <p class="date-text-premium" data-en="Punar Prathishta Brahmakalashotsava & Dharma Nema"
+                    data-kn="ನವೀಕರಣ ಪುನಃ ಪ್ರತಿಷ್ಠಾ ಬ್ರಹ್ಮಕಲಶೋತ್ಸವ ಹಾಗೂ ಧರ್ಮನೇಮ"
+                    data-ml="പുനഃപ്രതിഷ്ഠാ ബ്രഹ്മകലശോത്സവവും ധർമ്മനേമവും">
+                    Brahmakalashotsava & Dharma Nema
+                </p>
+                <div class="golden-separator mx-auto" style="width: 15rem; opacity: 0.5;"></div>
+                <p class="date-range-hero" data-en="26 March – 29 March 2026" data-kn="26-29 ಮಾರ್ಚ್ 2026"
+                    data-ml="26 മാർച്ച് – 29 മാർച്ച് 2026">
+                    26 March – 29 March 2026
+                </p>
+            </div>
+        </div>
+
+        <div class="hero-action-btns text-center reveal-anim delay-1">
+            <div class="btn-group">
+                <a href="#schedule" class="btn-gold-ornate"><i class="fa-solid fa-calendar-check"></i> <span
+                        data-en="View Schedule" data-kn="ವೇಳಾಪಟ್ಟಿ" data-ml="പരിപാടികൾ കാണുക">View Schedule</span></a>
+                <a href="#gallery" class="btn-gold-ornate"><i class="fa-solid fa-images"></i> <span
+                        data-en="View Gallery" data-kn="ಚಿತ್ರಸಂಪುಟ" data-ml="ഗാലറി കാണുക">View Gallery</span></a>
+            </div>
+        </div>
+
+        <div class="scroll-indicator fade-float">
+            <span class="scroll-text" data-en="Scroll to Explore" data-kn="ಕೆಳಗೆ ಸ್ಕ್ರಾಲ್ ಮಾಡಿ"
+                data-ml="താഴേക്ക് പോകുക">Scroll to Explore</span>
+            <div class="scroll-arrow"><i class="fa-solid fa-chevron-down"></i></div>
+        </div>
+    </section>
+
+    <!-- ====== HISTORY / NOSTALGIC PAGE ====== -->
+    <section id="history" class="history-section relative-z section-pad">
+        <div class="container container-max">
+            <div class="ornate-frame reveal-card">
+                <!-- Frame Corners -->
+                <div class="frame-corner tl"></div>
+                <div class="frame-corner tr"></div>
+                <div class="frame-corner bl"></div>
+                <div class="frame-corner br"></div>
+
+                <div class="grid-2col align-center">
+                    <div class="history-content">
+                        <h4 class="kannada-text gold-subheading"><span data-en="ABOUT" data-kn="ಇತಿಹಾಸ"
+                                data-ml="ചരിത്രം">ABOUT</span>
+                        </h4>
+                        <h2 class="section-heading mb-1" data-en="A Legacy of Divine Power"
+                            data-kn="ದೈವಿಕ ಶಕ್ತಿಯ ಇತಿಹಾಸ" data-ml="ദിവ്യശക്തിയുടെ പൈതൃകം">A Legacy of Divine Power</h2>
+                        <h3 class="subtitle-gold mb-3"><span data-en="Historic Importance" data-kn="ಐತಿಹಾಸಿಕ ಮಹತ್ವ"
+                                data-ml="ചരിത്രപരമായ പ്രാധാന്യം">Historic Importance</span></h3>
+
+                        <p class="history-text"
+                            data-en="The Arjal Taravadu Shree Dhoomavathi Daivasthana, located in Adkathbail, Kasaragod, is a sacred sanctuary held in high regard for its divine presence. Founded on a strong foundation of lineage (Vamshaparamparya), this holy site has been maintained under the management of the Arjal family and with the collective support of the local community."
+                            data-kn="ಕಾಸರಗೋಡು ಜಿಲ್ಲೆಯ ಅಡ್ಕತ್ತಬೈಲ್‌ನಲ್ಲಿರುವ ಅರ್ಜಾಲು ತರವಾಡು ಶ್ರೀ ಧೂಮಾವತಿ ದೈವಸ್ಥಾನವು ಭವ್ಯವಾದ ವಂಶಪಾರಂಪರ್ಯದ ತಳಹದಿಯನ್ನು ಹೊಂದಿದೆ. ಇದು ಅರ್ಜಾಲು ಮನೆತನದವರ ಕ್ಷೇತ್ರಾಧಿಕಾರದಲ್ಲಿ ಊರ ಪರವೂರ ಭಕ್ತರ ನೆರವಿನಿಂದ ಪೂಜಾದಿ ಉತ್ಸವಗಳೊಂದಿಗೆ ದೈವಿಕ ಶಕ್ತಿಯ ಕೇಂದ್ರವಾಗಿದೆ."
+                            data-ml="കാസർഗോഡ് ജില്ലയിലെ അഡ്ക്കത്തബയലിൽ സ്ഥിതി ചെയ്യുന്ന അർജാൽ തറവാട് ശ്രീ ധൂമാവതി ദൈനസ്ഥാനം അഭൂതപൂർവ്വമായ ദിവ്യസാന്നിധ്യത്താൽ അനുഗ്രഹീതമാണ്. അർജാൽ കുടുംബത്തിന്റെ മേൽനോട്ടത്തിൽ ദേശവാസികളുടെ പിന്തുണയോടെ ഇതൊരു പ്രധാന ആരാധനാ കേന്ദ്രമായി നിലകൊള്ളുന്നു.">
+                            The Arjal Taravadu Shree Dhoomavathi Daivasthana, located in Adkathbail, Kasaragod, is a
+                            sacred sanctuary held in high regard for its divine presence. Founded on a strong foundation
+                            of lineage (Vamshaparamparya), this holy site has been maintained under the management of
+                            the Arjal family and with the collective support of the local community.</p>
+                        <p class="history-text mt-2"
+                            data-en="Following the divine guidance of the Ashtamangala Prashne, the Daivasthana has undergone a complete renovation. The upcoming Punar Prathishta Brahmakalashotsava and Dharma Nema rituals will restore the spiritual aura and glory of the sanctuary for generations to come."
+                            data-kn="ಅಷ್ಟಮಂಗಲ ಪ್ರಶ್ನೆಯಲ್ಲಿ ಕಂಡುಬಂದಂತೆ ದೈವಸ್ಥಾನವನ್ನು ನವೀಕರಿಸಿ ಹೊಸಪೀಠ, ಕೀರ್ತಿಮುಖಿ, ರಕ್ಷಣಾಗೋಡೆ ಹಾಗೂ ನೂತನ ಕಟ್ಟೆಯ ನಿರ್ಮಾಣ ಕಾರ್ಯಗಳು ಪೂರ್ತಿಗೊಂಡಿದೆ. ಈ ಪುಣ್ಯಪ್ರದವಾದ ನವೀಕರಣ ಪುನಃ ಪ್ರತಿಷ್ಠಾ ಬ್ರಹ್ಮಕಲಶೋತ್ಸವದ ಶುಭ ಸಂದರ್ಭಕ್ಕೆ ಸರ್ವರಿಗೂ ಆದರದ ಸ್ವಾಗತ."
+                            data-ml="അഷ്ടമംഗല പ്രശ്നത്തിന്റെ വിധിപ്രകാരം ക്ഷേത്രത്തിന്റെ നവീകരണ പ്രവർത്തനങ്ങൾ പൂർത്തിയായിക്കഴിഞ്ഞു. ഈ പുണ്യവേളയിൽ നടക്കുന്ന പുനഃപ്രതിഷ്ഠാ ബ്രഹ്മകലശോത്സവത്തിലും ധർമ്മനേമത്തിലും പങ്കുകൊള്ളാൻ മുഴുവൻ ഭക്തരെയും സ്വാഗതം ചെയ്യുന്നു.">
+                            Following the divine guidance of the Ashtamangala Prashne, the Daivasthana has undergone
+                            a complete renovation. The upcoming Punar Prathishta Brahmakalashotsava and Dharma Nema
+                            rituals will restore the spiritual aura and glory of the sanctuary for generations to come.
+                        </p>
+                    </div>
+                    <div class="history-image text-center box-shadow-glow image-wrap-ornate">
+                        <img src="assets/temple.png" alt="Daivasthana Temple" class="fluid-img border-gold-thick"
+                            style="box-shadow: 0 10px 30px rgba(0,0,0,0.8);">
+                    </div>
+                </div>
+            </div>
+
+            <!-- ABOUT THARAVAD -->
+            <div class="ornate-frame reveal-card mt-5">
+                <!-- Frame Corners -->
+                <div class="frame-corner tl"></div>
+                <div class="frame-corner tr"></div>
+                <div class="frame-corner bl"></div>
+                <div class="frame-corner br"></div>
+
+                <div class="grid-2col align-center alt-grid">
+                    <div class="history-content">
+                        <h4 class="kannada-text gold-subheading"><span data-en="HERITAGE" data-kn="ಪರಂಪರೆ"
+                                data-ml="പൈതൃകം">HERITAGE</span>
+                        </h4>
+                        <h2 class="section-heading mb-1" data-en="The Ancestral Tharavad" data-kn="ಮೂಲ ತರವಾಡು ಮನೆ"
+                            data-ml="തറവാട് വീട്">The
+                            Ancestral Tharavad</h2>
+                        <h3 class="subtitle-gold mb-3"><span data-en="Restored with Devotion" data-kn="ಭಕ್ತಿಯಿಂದ ನವೀಕರಣ"
+                                data-ml="ഭക്തിയോടെ നവീകരിച്ചത്">Restored with Devotion</span></h3>
+
+                        <p class="history-text"
+                            data-en="The Arjal Tharavad house stands as a glorious symbol of our family's rich heritage, unbroken traditions, and deep-rooted devotion. Serving as the foundation of our lineage, it represents the heart of our community."
+                            data-kn="ಅರ್ಜಾಲು ತರವಾಡು ಮನೆಯು ನಮ್ಮ ಕುಟುಂಬದ ಶ್ರೀಮಂತ ಪರಂಪರೆ, ಮುರಿಯದ ಸಂಪ್ರದಾಯಗಳು ಮತ್ತು ಆಳವಾದ ಭಕ್ತಿಯ ಭವ್ಯ ಸಂಕೇತವಾಗಿ ನಿಂತಿದೆ. ನಮ್ಮ ವಂಶಾವಳಿಯ ಅಡಿಪಾಯವಾಗಿ ಸೇವೆ ಸಲ್ಲಿಸುತ್ತಿರುವ ಇದು ನಮ್ಮ ಸಮಾಜದ ಹೃದಯಭಾಗವಾಗಿದೆ."
+                            data-ml="അർജാൽ തറവാട് വീട് നമ്മുടെ കുടുംബത്തിന്റെ സമ്പന്നമായ പൈതൃകത്തിന്റെയും മുറിയാത്ത പാരമ്പര്യത്തിന്റെയും ഭക്തിയുടെയും മഹത്തായ പ്രതീകമായി നിലകൊള്ളുന്നു. നമ്മുടെ വംശത്തിന്റെ അടിത്തറയായ ഇത് സമൂഹത്തിന്റെ ഹൃദയഭാഗമാണ്.">
+                            The Arjal Tharavad house stands as a glorious symbol of our family's rich heritage, unbroken
+                            traditions, and deep-rooted devotion. Serving as the foundation of our lineage, it
+                            represents the heart of our community.</p>
+                        <p class="history-text mt-2"
+                            data-en="To preserve its historical architecture and immense spiritual significance, the ancestral Tharavad house was completely renovated a few years back. Today, it stands renewed, blending traditional aesthetics with enduring strength."
+                            data-kn="ಇದರ ಐತಿಹಾಸಿಕ ವಾಸ್ತುಶಿಲ್ಪ ಮತ್ತು ಅಪಾರ ಆಧ್ಯಾತ್ಮಿಕ ಮಹತ್ವವನ್ನು ಉಳಿಸುವ ಉದ್ದೇಶದಿಂದ, ಮೂಲ ತರವಾಡು ಮನೆಯನ್ನು ಕೆಲವು ವರ್ಷಗಳ ಹಿಂದೆ ಸಂಪೂರ್ಣವಾಗಿ ನವೀಕರಿಸಲಾಯಿತು. ಇಂದು ಇದು ಸಾಂಪ್ರದಾಯಿಕ ಸೌಂದರ್ಯ ಮತ್ತು ಶಕ್ತಿಯೊಂದಿಗೆ ನವೀಕರಣಗೊಂಡು ನಿಂತಿದೆ."
+                            data-ml="ഇതിന്റെ ചരിത്രപരമായ വാസ്തുവിദ്യയും ആത്മീയ പ്രാധാന്യവും നിലനിർത്താനായി എതാനും വർഷങ്ങൾക്കു മുൻപ് തറവാട് പൂർണ്ണമായി നവീകരിച്ചു. ഇന്ന് അത് പരമ്പരാഗത ഭംഗിയും കരുത്തും നിലനിർത്തിക്കൊണ്ട് തലയുയർത്തി നിൽക്കുന്നു.">
+                            To preserve its historical architecture and immense spiritual significance, the ancestral
+                            Tharavad house was completely renovated a few years back. Today, it stands renewed, blending
+                            traditional aesthetics with enduring strength.
+                        </p>
+                    </div>
+                    <div class="history-image text-center box-shadow-glow image-wrap-ornate">
+                        <img src="assets/tharavad.png" alt="Arjal Taravadu House" class="fluid-img border-gold-thick"
+                            style="box-shadow: 0 10px 30px rgba(0,0,0,0.8);">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== SCHEDULE DETAILS ====== -->
+    <section id="schedule" class="schedule-section relative-z section-pad">
+        <div class="container container-large">
+
+            <div class="text-center mobile-only pb-3 reveal-card">
+                <h3 class="section-title-mobile" data-en="Mahotsava Schedule" data-kn="ಮಹೋತ್ಸವ ಕಾರ್ಯಕ್ರಮ"
+                    data-ml="മഹോത്സവ പരിപാടികൾ">Mahotsava
+                    Schedule</h3>
+            </div>
+
+            <div class="schedule-wrapper mx-auto" style="max-width: 900px;">
+                <!-- Parchment Schedule List -->
+                <div class="parchment-scroll scroll-flex reveal-card">
+                    <h3 class="scroll-title text-center desktop-only" data-en="SCHEDULE" data-kn="ವೇಳಾಪಟ್ಟಿ"
+                        data-ml="സമയക്രമം">SCHEDULE
+                    </h3>
+                    <h2 class="sub-heading-dark text-center desktop-only mb-3" data-en="Auspicious Rituals"
+                        data-kn="ಶುಭ ಕಾರ್ಯಕ್ರಮಗಳು" data-ml="പുണ്യകർമ്മങ്ങൾ">Auspicious Rituals</h2>
+
+                    <div class="parchment-cards-list">
+                        <!-- item -->
+                        <div class="card-item">
+                            <div class="thumb-wrap"><img src="assets/tharavad.png" alt="Ceremony"></div>
+                            <div class="card-text">
+                                <h4 data-en="26 Mar: Horekanike & Rituals" data-kn="26 ಮಾರ್ಚ್: ಹೊರೆಕಾಣಿಕೆ ಮೆರವಣಿಗೆ"
+                                    data-ml="മാർച്ച് 26: ഹോരെകാണിക്കെ & പുണ്യകർമ്മങ്ങൾ">
+                                    26 Mar: Horekanike & Rituals</h4>
+                                <p data-en="<strong>3:00 PM:</strong> Hasiruvani Horekanike from Gudde Mahalingeshwara Kshetra & Ugrana Tumbisuvudu<br><strong>4:00 PM:</strong> Bhajane by Beeranthabail Mahila Bhajana Sangha<br><strong>5:00 PM:</strong> Poornakumbha Swagata to Brahmasri Vishnuprasad Thanthri<br><strong>6:00 PM:</strong> Vaasthu Homa, Rakshoghna Homa, Vaasthu Bali & other rituals<br><strong>8:00 PM:</strong> Bhajane by Ananda Lahari Ananthapura<br><strong>8:30 PM:</strong> Annadana"
+                                    data-kn="<strong>ಮಧ್ಯಾಹ್ನ 3:00ಕ್ಕೆ:</strong> ಗುಡ್ಡೆ ದೇವಸ್ಥಾನದಿಂದ ಹಸಿರುವಾಣಿ ಹೊರೆಕಾಣಿಕೆ ಮೆರವಣಿಗೆ ಹಾಗೂ ಉಗ್ರಾಣ ತುಂಬಿಸುವುದು<br><strong>4:00ರಿಂದ:</strong> ಭಜನೆ (ಬೀರಂತಬೈಲ್ ಮಹಿಳಾ ಭಜನಾ ಸಂಘ)<br><strong>5:00ಕ್ಕೆ:</strong> ಬ್ರಹ್ಮಶ್ರೀ ವಿಷ್ಣುಪ್ರಕಾಶ್ ತಂತ್ರಿಗಳಿಗೆ ಪೂರ್ಣಕುಂಭ ಸ್ವಾಗತ<br><strong>6:00ರಿಂದ:</strong> ವಾಸ್ತುಹೋಮ, ರಾಕ್ಷೋಘ್ನ ಹೋಮ, ವಾಸ್ತು ಬಲಿ ಇತ್ಯಾದಿ<br><strong>8:00ರಿಂದ:</strong> ಭಜನೆ (ಆನಂದ ಲಹರಿ ಅನಂತಪುರ)<br><strong>8:30ರಿಂದ:</strong> ಅನ್ನದಾನ"
+                                    data-ml="<strong>ഉച്ചയ്ക്ക് 3:00 മണിക്ക്:</strong> ഗുഡ്ഡെ ക്ഷേത്രത്തിൽ നിന്നും ഹസിരുവാണി ഹോരെകാണിക്കെ ഘോഷയാത്രയും ഉഗ്രാണ നിറയ്ക്കലും<br><strong>4:00 മുതൽ:</strong> ഭജന (ബീരന്തബയൽ മഹിളാ ഭജന സംഘം)<br><strong>5:00 മണിക്ക്:</strong> ബ്രഹ്മശ്രീ വിഷ്ണുപ്രകാശ് തന്ത്രികൾക്ക് പൂർണ്ണകുംഭ സ്വാഗതം<br><strong>6:00 മുതൽ:</strong> വാസ്തുഹോമം, രാക്ഷോഘ്ന ഹോമം, വാസ്തു ബലി തുടങ്ങിയവ<br><strong>8:00 മുതൽ:</strong> ഭജന (ആനന്ദ ലഹരി അനന്തപുര)<br><strong>8:30 മുതൽ:</strong> അന്നദാനം">
+                                    <strong>3:00 PM:</strong> Hasiruvani Horekanike from Gudde Mahalingeshwara Kshetra &
+                                    Ugrana Tumbisuvudu<br><strong>4:00 PM:</strong> Bhajane by Beeranthabail Mahila
+                                    Bhajana Sangha<br><strong>5:00 PM:</strong> Poornakumbha Swagata to Brahmasri
+                                    Vishnuprasad Thanthri<br><strong>6:00 PM:</strong> Vaasthu Homa, Rakshoghna Homa,
+                                    Vaasthu Bali & other rituals<br><strong>8:00 PM:</strong> Bhajane by Ananda Lahari
+                                    Ananthapura<br><strong>8:30 PM:</strong> Annadana
+                                </p>
+                            </div>
+                        </div>
+                        <!-- item -->
+                        <div class="card-item">
+                            <div class="thumb-wrap"><img src="assets/pooja.png" alt="Punar"></div>
+                            <div class="card-text">
+                                <h4 data-en="27 Mar: Prathishta Muhurtha" data-kn="27 ಮಾರ್ಚ್: ಪ್ರತಿಷ್ಠಾ ಮುಹೂರ್ತ"
+                                    data-ml="മാർച്ച് 27: പ്രതിഷ്ഠാ മുഹൂർത്തം">27 Mar:
+                                    Prathishta Muhurtha</h4>
+                                <p data-en="<strong>6:00 AM:</strong> Maha Ganapathi Homa, Brahmakalasha Pooje<br><strong>9:24 AM - 10:47 AM:</strong> Prathishte of Shree Dhoomavathi Daiva & Katte Prathishte<br><strong>12:30 PM:</strong> Annadana<br><strong>1:30 PM:</strong> Yakshagana Koota led by Sri Gopalakrishna Adiga<br><strong>4:00 PM:</strong> Poornakumbha Swagata to Edneer Swamiji & Formal Inauguration<br><strong>7:00 PM:</strong> 'Geetha Sahithya Sambhrama' by Vittal Nayak Kalladka<br><strong>8:00 PM:</strong> Annadana<br><strong>9:00 PM:</strong> Dance Variety by Local Children"
+                                    data-kn="<strong>ಬೆಳಿಗ್ಗೆ 6:00ಕ್ಕೆ:</strong> ಮಹಾಗಣಪತಿ ಹೋಮ, ಬ್ರಹ್ಮಕಲಶ ಪೂಜೆ<br><strong>9:24 - 10:47:</strong> ಶ್ರೀ ಧೂಮಾವತಿ ದೈವದ ಪ್ರತಿಷ್ಠೆ ಹಾಗೂ 39 ದೈವಗಳ ಕಟ್ಟೆ ಪ್ರತಿಷ್ಠೆ<br><strong>ಮಧ್ಯಾಹ್ನ 12:30ಕ್ಕೆ:</strong> ಅನ್ನದಾನ<br><strong>1:30ರಿಂದ:</strong> ಯಕ್ಷಗಾನ ಕೂಟ<br><strong>ಸಂಜೆ 4:00ಕ್ಕೆ:</strong> ಎಡನೀರು ಶ್ರೀಗಳಿಗೆ ಪೂರ್ಣಕುಂಭ ಸ್ವಾಗತ & ಉದ್ಘಾಟನೆ<br><strong>ರಾತ್ರಿ 7:00ರಿಂದ:</strong> 'ಗೀತಾ ಸಾಹಿತ್ಯ ಸಂಭ್ರಮ' (ವಿಠಲ ನಾಯಕ್ ಕಲ್ಲಡ್ಕ)<br><strong>ರಾತ್ರಿ 8:00ಕ್ಕೆ:</strong> ಅನ್ನದಾನ<br><strong>9:00ರಿಂದ:</strong> ಸ್ಥಳೀಯ ಮಕ್ಕಳಿಂದ ನೃತ್ಯ ವೈವಿಧ್ಯ"
+                                    data-ml="<strong>രാവിലെ 6:00 മണിക്ക്:</strong> മഹാഗണപതി ഹോമം, ബ്രഹ്മകലശ പൂജ<br><strong>9:24 - 10:47:</strong> ശ്രീ ധൂമാവതി അമ്മാറുടെ പ്രതിഷ്ഠയും 39 ദൈവങ്ങളുടെ കട്ടേ പ്രതിഷ്ഠയും<br><strong>ഉച്ചയ്ക്ക് 12:30 മണിക്ക്:</strong> അന്നദാനം<br><strong>1:30 മുതൽ:</strong> യക്ഷഗാന കൂട്ടം<br><strong>വൈകുന്നേരം 4:00 മണിക്ക്:</strong> എടനീർ സ്വാമിജിക്ക് പൂർണ്ണകുംഭ സ്വാഗതവും ഉത്ഘാടനവും<br><strong>രാത്രി 7:00 മുതൽ:</strong> 'ഗീതാ സാഹിത്യ സംഭ്രമം' (വിഠൽ നായക്ക് കല്ലഡ്ക്ക)<br><strong>രാത്രി 8:00 മണിക്ക്:</strong> അന്നദാനം<br><strong>9:00 മുതൽ:</strong> കുട്ടികളുടെ നൃത്ത വൈവിധ്യം">
+                                    <strong>6:00 AM:</strong> Maha Ganapathi Homa, Brahmakalasha Pooje<br><strong>9:24
+                                        AM - 10:47 AM:</strong> Prathishte of Shree Dhoomavathi Daiva & Katte
+                                    Prathishte<br><strong>12:30 PM:</strong> Annadana<br><strong>1:30 PM:</strong>
+                                    Yakshagana Koota led by Sri Gopalakrishna Adiga<br><strong>4:00 PM:</strong>
+                                    Poornakumbha Swagata to Edneer Swamiji & Formal Inauguration<br><strong>7:00
+                                        PM:</strong> 'Geetha Sahithya Sambhrama' by Vittal Nayak
+                                    Kalladka<br><strong>8:00 PM:</strong> Annadana<br><strong>9:00 PM:</strong> Dance
+                                    Variety by Local Children
+                                </p>
+                            </div>
+                        </div>
+                        <!-- item -->
+                        <div class="card-item">
+                            <div class="thumb-wrap"><img src="assets/theyyam.png" alt="Theyyam"></div>
+                            <div class="card-text">
+                                <h4 data-en="28 Mar: Homa & Guliganakola" data-kn="28 ಮಾರ್ಚ್: ಹೋಮ ಮತ್ತು ಗುಳಿಗನಕೋಲ">28
+                                    Mar:
+                                    Homa & Guliganakola</h4>
+                                <p data-en="<strong>8:00 AM:</strong> Ganapathi Homa, Mudipu Pooje<br><strong>12:00 PM:</strong> Prasada Vitarane<br><strong>1:00 PM:</strong> Annadana<br><strong>1:30 PM:</strong> Harikatha 'Gajagouri Vratha' by Sri Sudhakar Kotekunja<br><strong>3:30 PM:</strong> Bhajane by Sri Sathyanarayana Mandali<br><strong>5:00 PM:</strong> Bhajane by Sri Subrahmanya Sangha<br><strong>6:30 PM:</strong> Kunitha Bhajane by Dharmashakti Pampakale<br><strong>7:00 PM:</strong> Shree Daivagala Bhandara Iliyuvudu<br><strong>8:00 PM:</strong> Shree Guliganakola & Upadaivagala Kola<br><strong>9:00 PM:</strong> Annadana"
+                                    data-kn="<strong>ಬೆಳಿಗ್ಗೆ 8:00ಕ್ಕೆ:</strong> ಗಣಪತಿ ಹೋಮ, ಮುಡಿಪು ಪೂಜೆ<br><strong>12:00ಕ್ಕೆ:</strong> ಪ್ರಸಾದ ವಿತರಣೆ<br><strong>1:00ಕ್ಕೆ:</strong> ಅನ್ನದಾನ<br><strong>1:30ರಿಂದ:</strong> ಹರಿಕಥಾ ಸತ್ಸಂಗ 'ಗಜಗೌರಿ ವ್ರತ'<br><strong>3:30ರಿಂದ:</strong> ಭಜನೆ (ಶ್ರೀ ಸತ್ಯನಾರಾಯಣ ಮಂಡಳಿ)<br><strong>5:00ರಿಂದ:</strong> ಭಜನೆ (ಶ್ರೀ ಸುಬ್ರಹ್ಮಣ್ಯ ಸಂಘ)<br><strong>6:30ರಿಂದ:</strong> ಕುಣಿತ ಭಜನೆ (ಧರ್ಮಶಕ್ತಿ ಪಂಪಕಲೆ)<br><strong>7:00ರಿಂದ:</strong> ಶ್ರೀ ದೈವಗಳ ಭಂಡಾರ ಇಳಿಯುವುದು<br><strong>ರಾತ್ರಿ 8:00ಕ್ಕೆ:</strong> ಶ್ರೀ ಗುಳಿಗನಕೋಲ & ಉಪದೈವಗಳ ಕೋಲ<br><strong>ರಾತ್ರಿ 9:00ಕ್ಕೆ:</strong> ಅನ್ನದಾನ"
+                                    data-ml="<strong>രാവിലെ 8:00 മണിക്ക്:</strong> ഗണപതി ഹോമം, മുടിപ്പു പൂജ<br><strong>12:00 മണിക്ക്:</strong> പ്രസാദ വിതരണം<br><strong>1:00 മണിക്ക്:</strong> അന്നദാനം<br><strong>1:30 മുതൽ:</strong> ഹരികഥാ സത്സംഗം 'ഗജഗൗരി വ്രതം'<br><strong>3:30 മുതൽ:</strong> ഭജന (ശ്രീ സത്യനാരായണ മണ്ഡലി)<br><strong>5:00 മുതൽ:</strong> ഭജന (ശ്രീ സുബ്രഹ്മണ്യ സംഘം)<br><strong>6:30 മുതൽ:</strong> ഭജന (ധർമ്മശക്തി പമ്പകല)<br><strong>7:00 മുതൽ:</strong> ശ്രീ ദൈവങ്ങളുടെ ഭണ്ഡാരം ഇറങ്ങൽ<br><strong>രാത്രി 8:00 മണിക്ക്:</strong> ശ്രീ ഗുളികനകോലവും ഉപദൈവങ്ങളുടെ കോലവും<br><strong>രാത്രി 9:00 മണിക്ക്:</strong> അന്നദാനം">
+                                    <strong>8:00 AM:</strong> Ganapathi Homa, Mudipu Pooje<br><strong>12:00 PM:</strong>
+                                    Prasada Vitarane<br><strong>1:00 PM:</strong> Annadana<br><strong>1:30 PM:</strong>
+                                    Harikatha 'Gajagouri Vratha' by Sri Sudhakar Kotekunja<br><strong>3:30 PM:</strong>
+                                    Bhajane by Sri Sathyanarayana Mandali<br><strong>5:00 PM:</strong> Bhajane by Sri
+                                    Subrahmanya Sangha<br><strong>6:30 PM:</strong> Kunitha Bhajane by Dharmashakti
+                                    Pampakale<br><strong>7:00 PM:</strong> Shree Daivagala Bhandara
+                                    Iliyuvudu<br><strong>8:00 PM:</strong> Shree Guliganakola & Upadaivagala
+                                    Kola<br><strong>9:00 PM:</strong> Annadana
+                                </p>
+                            </div>
+                        </div>
+                        <!-- item -->
+                        <div class="card-item">
+                            <div class="thumb-wrap"><img src="assets/temple.png" alt="Prasada"></div>
+                            <div class="card-text">
+                                <h4 data-en="29 Mar: Dharma Nema & Kola" data-kn="29 ಮಾರ್ಚ್: ಧರ್ಮನೇಮ ಹಾಗೂ ಕೋಲ"
+                                    data-ml="മാർച്ച് 29: ധർമ്മനേമവും കോലവും">29 Mar:
+                                    Dharma Nema & Kola</h4>
+                                <p data-en="<strong>8:00 AM:</strong> Arjal Shree Dhoomavathi Dharmadaivada Nema & Upadaivagala Kola<br><strong>12:00 PM:</strong> Prasada Vitarane<br><strong>12:30 PM:</strong> Annadana<br><strong>7:00 PM:</strong> Golethadiyalli Ondu Kadime Nalvattu Daivagala Kola & Prasada<br><strong>9:00 PM:</strong> Annadana"
+                                    data-kn="<strong>ಬೆಳಿಗ್ಗೆ 8:00ಕ್ಕೆ:</strong> ಅರ್ಜಾಲು ಶ್ರೀ ಧೂಮಾವತಿ ಧರ್ಮದೈವದ ನೇಮ & ಉಪದೈವಗಳ ಕೋಲ<br><strong>12:00ಕ್ಕೆ:</strong> ಪ್ರಸಾದ ವಿತರಣೆ<br><strong>12:30ಕ್ಕೆ:</strong> ಅನ್ನದಾನ<br><strong>ರಾತ್ರಿ 7:00ಕ್ಕೆ:</strong> ಗೋಲೆತ್ತಡಿಯಲ್ಲಿ ಒಂದು ಕಡಿಮೆ ನಲ್ವತ್ತು ದೈವಗಳ ಕೋಲ & ಪ್ರಸಾದ ವಿತರಣೆ<br><strong>ರಾತ್ರಿ 9:00ಕ್ಕೆ:</strong> ಅನ್ನದಾನ"
+                                    data-ml="<strong>രാവിലെ 8:00 മണിക്ക്:</strong> അർജാൽ ശ്രീ ധൂമാവതി ധർമ്മദൈവത്തിന്റെ നേമവും ഉപദൈവങ്ങളുടെ കോലവും<br><strong>12:00 മണിക്ക്:</strong> പ്രസാദ വിതരണം<br><strong>12:30 മണിക്ക്:</strong> അന്നദാനം<br><strong>രാത്രി 7:00 മണിക്ക്:</strong> ഗോലെത്തടിയിൽ മുപ്പത്തി ഒമ്പത് ദൈവങ്ങളുടെ കോലവും പ്രസാദ വിതരണവും<br><strong>രാത്രി 9:00 മണിക്ക്:</strong> അന്നദാനം">
+                                    <strong>8:00 AM:</strong> Arjal Shree Dhoomavathi Dharmadaivada Nema & Upadaivagala
+                                    Kola<br><strong>12:00 PM:</strong> Prasada Vitarane<br><strong>12:30 PM:</strong>
+                                    Annadana<br><strong>7:00 PM:</strong> Golethadiyalli Ondu Kadime Nalvattu Daivagala
+                                    Kola & Prasada<br><strong>9:00 PM:</strong> Annadana
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="text-center mt-4">
+                        <a href="assets/downloadable/Arjal%20shree%20dhoomavathi%20deivasthana%20schedule.pdf"
+                            target="_blank" download="Arjal_Shree_Dhoomavathi_Schedule.pdf"
+                            class="btn-solid-dark-gold mx-auto" style="text-decoration: none; display: inline-block;">
+                            <span data-en="Download Full Schedule PDF" data-kn="ಪೂರ್ಣ ವೇಳಾಪಟ್ಟಿ ಡೌನ್‌ಲೋಡ್"
+                                data-ml="പൂർണ്ണ സമയക്രമം PDF ഡൗൺലോഡ് ചെയ്യുക">Download Full
+                                Schedule PDF</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== GALLERY SECTION ====== -->
+    <section id="gallery" class="gallery-section relative-z section-pad">
+        <div class="container text-center">
+            <div class="text-center mb-5 reveal-card">
+                <h4 class="kannada-text gold-subheading" data-en="VISUALS" data-kn="ಛಾಯಾಚಿತ್ರಗಳು" data-ml="ചിത്രങ്ങൾ">
+                    VISUALS</h4>
+                <h2 class="section-heading" data-en="Glimpse of Glory" data-kn="ದೈವಿಕ ಸನ್ನಿಧಾನದ ನೋಟ"
+                    data-ml="ദിവ്യമായ കാഴ്ചകൾ">Glimpse of Glory
+                </h2>
+                <div class="golden-separator mx-auto" style="width: 150px;"></div>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item reveal-card" data-index="0">
+                    <img src="assets/gallery/img7.jpeg" alt="Arjal Gallery 1" class="gallery-img">
+                </div>
+                <div class="gallery-item reveal-card delay-1" data-index="1">
+                    <img src="assets/gallery/img3.jpeg" alt="Arjal Gallery 2" class="gallery-img">
+                </div>
+                <div class="gallery-item reveal-card delay-2" data-index="2">
+                    <img src="assets/gallery/img10.jpeg" alt="Arjal Gallery 3" class="gallery-img">
+                </div>
+                <div class="gallery-item reveal-card" data-index="3">
+                    <img src="assets/gallery/img2.jpeg" alt="Arjal Gallery 4" class="gallery-img">
+                </div>
+                <div class="gallery-item reveal-card delay-1" data-index="4">
+                    <img src="assets/gallery/img9.jpeg" alt="Arjal Gallery 5" class="gallery-img">
+                </div>
+                <div class="gallery-item reveal-card delay-2" data-index="5">
+                    <img src="assets/gallery/img.png" alt="Arjal Gallery 6" class="gallery-img">
+                </div>
+                <div class="gallery-item reveal-card" data-index="6">
+                    <img src="assets/gallery/img8.jpeg" alt="Arjal Gallery 7" class="gallery-img">
+                </div>
+                <div class="gallery-item reveal-card delay-1" data-index="7">
+                    <img src="assets/gallery/img4.jpeg" alt="Arjal Gallery 8" class="gallery-img">
+                </div>
+                <div class="gallery-item reveal-card delay-2" data-index="8">
+                    <img src="assets/gallery/img1.jpeg" alt="Arjal Gallery 9" class="gallery-img">
+                </div>
+                <div class="gallery-item reveal-card" data-index="9">
+                    <img src="assets/gallery/img6.jpeg" alt="Arjal Gallery 10" class="gallery-img">
+                </div>
+                <div class="gallery-item reveal-card delay-1" data-index="10">
+                    <img src="assets/gallery/img5.jpeg" alt="Arjal Gallery 11" class="gallery-img">
+                </div>
+            </div>
+        </div>
+
+        <!-- Lightbox for Gallery -->
+        <div id="lightbox" class="lightbox">
+            <span class="close-btn">&times;</span>
+            <img class="lightbox-content" id="lightbox-img">
+            <div id="caption"></div>
+            <a class="prev" onclick="changeImage(-1)">&#10094;</a>
+            <a class="next" onclick="changeImage(1)">&#10095;</a>
+        </div>
+    </section>
+
+    <!-- ====== COMMITTEE & PATRONS ====== -->
+    <section id="committee" class="committee-section relative-z section-pad">
+        <div class="container text-center">
+            <h3 class="subtitle-gold" data-en="Patrons & Committee" data-kn="ಗಣ್ಯರು ಹಾಗೂ ಸಮಿತಿ"
+                data-ml="രക്ഷാധികാരികളും കമ്മിറ്റിയും">Patrons & Committee</h3>
+            <div class="golden-separator mx-auto mb-4"></div>
+
+            <div class="grid-2col text-center committee-grid">
+                <div class="committee-card reveal-card">
+                    <h4 class="gold-color mb-1" data-en="Family Yajamana" data-kn="ಕುಟುಂಬದ ಯಜಮಾನರು"
+                        data-ml="കുടുംബ യജമാനൻ">Family Yajamana</h4>
+                    <p class="name-text" data-en="Shri Sanjeeva Rai Arjal" data-kn="ಶ್ರೀ ಸಂಜೀವ ರೈ ಅರ್ಜಾಲು"
+                        data-ml="ശ്രീ സഞ്ജീവ റായ് അർജാൽ">Shri Sanjeeva
+                        Rai Arjal</p>
+                </div>
+                <div class="committee-card reveal-card">
+                    <h4 class="gold-color mb-1" data-en="Committee President" data-kn="ಅಧ್ಯಕ್ಷರು"
+                        data-ml="കമ്മിറ്റി പ്രസിഡന്റ്">Committee President
+                    </h4>
+                    <p class="name-text" data-en="Shri Subbanna Rai Puthrakala" data-kn="ಶ್ರೀ ಸುಬ್ಬಣ್ಣ ರೈ ಪುತ್ರಕಳ"
+                        data-ml="ശ്രീ സുബ്ബണ്ണ റായ് പുത്രകള">Shri
+                        Subbanna Rai Puthrakala</p>
+                </div>
+            </div>
+
+            <p class="mt-4 cinzel gold-color" style="opacity: 0.8;" data-en="& All Devotees of Arjal Taravadu"
+                data-kn="ಹಾಗೂ ಅರ್ಜಾಲು ತರವಾಡು ಸರ್ವ ಸದಸ್ಯರು" data-ml="കൂടാതെ അർജാൽ തറവാട്ടിലെ എല്ലാ ഭക്തരും">& All
+                Devotees of Arjal Taravadu</p>
+        </div>
+    </section>
+
+    <!-- ====== LOCATION & MAP ====== -->
+    <section id="location" class="relative-z section-pad" style="padding-top: 2rem;">
+        <div class="container text-center">
+            <h3 class="subtitle-gold" data-en="Route Map" data-kn="ಮಾರ್ಗಸೂಚಿ ನಕ್ಷೆ" data-ml="റൂട്ട് മാപ്പ്">Route Map
+            </h3>
+            <div class="golden-separator mx-auto mb-4"></div>
+
+            <div class="map-container reveal-card mx-auto" style="max-width: 1000px; padding: 0 1rem;">
+                <iframe
+                    src="https://maps.google.com/maps?q=Arjal%20Sree%20Doomavathi%20Temple,%20Adkathbail,%20Kasaragod,%20Kerala&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                    width="100%" height="400"
+                    style="border:0; border-radius: 8px; border: 2px solid var(--gold-mid); box-shadow: 0 10px 30px rgba(0,0,0,0.5);"
+                    allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+
+            <div class="mt-4 reveal-card delay-1">
+                <a href="https://maps.app.goo.gl/why9R19kj8tHdmoH8" target="_blank" class="btn-solid-dark-gold"
+                    style="display: inline-block; text-decoration: none;">
+                    <i class="fa-solid fa-directions"></i> <span data-en="Get Route Directions"
+                        data-kn="ಗೂಗಲ್ ಮ್ಯಾಪ್‌ನಲ್ಲಿ ಮಾರ್ಗ ಪಡೆಯಿರಿ" data-ml="ഗൂഗിൾ മാപ്പിൽ വഴി അറിയുക">Get Route
+                        Directions</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== FOOTER ====== -->
+    <footer class="footer-contact relative-z">
+        <div class="footer-content container text-center">
+            <div class="footer-logo mb-3">
+                <img src="assets/cleanlogo.png" alt="Arjal Logo" style="width: 80px; opacity: 0.6;">
+            </div>
+            <h4 class="cinzel gold-color mb-1">Arjal Sree Dhoomavathi Temple</h4>
+            <p class="outfit-font" style="opacity: 0.8; font-size: 0.95rem; line-height: 1.6;">
+                GX7H+MJW, Arjal Rd, Adkathbail, Siraj Nagar, <br>
+                Kasaragod, Kerala - 671121<br>
+                Contact: +91 9895384813
+            </p>
+            <div class="mt-2 mb-4">
+                <a href="https://maps.app.goo.gl/why9R19kj8tHdmoH8" target="_blank"
+                    style="color: var(--gold-bright); text-decoration: none; border: 1px solid var(--gold-mid); padding: 8px 16px; border-radius: 6px; font-size: 0.85rem; transition: 0.3s; background: rgba(0,0,0,0.4);"><i
+                        class="fa-solid fa-map-location-dot"></i> <span data-en="View on Google Maps"
+                        data-kn="ಗೂಗಲ್ ಮ್ಯಾಪ್‌ನಲ್ಲಿ ವೀಕ್ಷಿಸಿ" data-ml="ഗൂഗിൾ മാപ്പിൽ കാണുക">View on Google
+                        Maps</span></a>
+            </div>
+            <div class="footer-line mt-3 mb-3"></div>
+            <div class="footer-bottom">
+                <p>© 2026 Arjal Daivasthana Mahotsava</p>
+                <p style="font-size: 0.8rem; opacity: 0.5;">Designed and Developed by Rakshith Rai</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
