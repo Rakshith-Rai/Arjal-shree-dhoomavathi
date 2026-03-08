@@ -17,7 +17,7 @@
         href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800;900&family=Outfit:wght@300;400;500;600;700&display=swap"
         rel="stylesheet">
 
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=1.1">
 
     <!-- GSAP for Animations -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
@@ -33,6 +33,17 @@
     <div class="bg-vfx"></div>
     <div class="stars"></div>
     <canvas id="particles-canvas"></canvas>
+
+    <!-- Lightbox for Gallery (Top level) -->
+    <div id="lightbox" class="lightbox">
+        <div class="lightbox-nav-top">
+            <span class="close-btn">&times;</span>
+        </div>
+        <img class="lightbox-content" id="lightbox-img">
+        <div id="caption"></div>
+        <a class="prev" onclick="changeImage(-1)">&#10094;</a>
+        <a class="next" onclick="changeImage(1)">&#10095;</a>
+    </div>
 
     <!-- ====== UNIFIED NAVIGATION ====== -->
     <nav class="navbar relative-z">
@@ -363,16 +374,10 @@
                 <div class="gallery-item reveal-card delay-1" data-index="10">
                     <img src="assets/gallery/img5.jpeg" alt="Arjal Gallery 11" class="gallery-img">
                 </div>
+                <div class="gallery-item reveal-card delay-2" data-index="11">
+                    <img src="assets/gallery/img11.jpeg" alt="Arjal Gallery 12" class="gallery-img">
+                </div>
             </div>
-        </div>
-
-        <!-- Lightbox for Gallery -->
-        <div id="lightbox" class="lightbox">
-            <span class="close-btn">&times;</span>
-            <img class="lightbox-content" id="lightbox-img">
-            <div id="caption"></div>
-            <a class="prev" onclick="changeImage(-1)">&#10094;</a>
-            <a class="next" onclick="changeImage(1)">&#10095;</a>
         </div>
     </section>
 
@@ -482,6 +487,28 @@
         </div>
     </section>
 
+    <!-- ====== FINAL INVITATION ====== -->
+    <section id="final-invite" class="final-invite-section relative-z section-pad">
+        <div class="container text-center">
+            <div class="muga-wrap reveal-card">
+                <img src="assets/muga.jpeg" alt="Shree Dhoomavathi Muga" class="muga-img">
+                <div class="muga-overlay"></div>
+            </div>
+
+            <div class="mt-5 reveal-card">
+                <h2 class="section-heading" data-en="Heartfelt Invitation" data-kn="ಹಾರ್ದಿಕ ಸುಸ್ವಾಗತ"
+                    data-ml="ഹൃദ്യമായ സ്വാഗതം">Heartfelt Invitation</h2>
+                <p class="history-text mt-3 mx-auto" style="max-width: 800px;"
+                    data-en="You are cordially invited to witness this once-in-a-lifetime divine celebration. Let's join together and seek the blessings of Shree Dhoomavathi Daiva."
+                    data-kn="ಈ ಪುಣ್ಯ ಕಾಲದ ಸಂಭ್ರಮಕ್ಕೆ ನೀವೆಲ್ಲರೂ ಆಮಂತ್ರಿತರು. ಬನ್ನಿ, ಶ್ರೀ ಧೂಮಾವತಿ ದೈವದ ಕೃಪೆಗೆ ಪಾತ್ರರಾಗೋಣ."
+                    data-ml="ഈ പുണ്യമുഹൂർത്തിന് സാക്ഷ്യം വഹിക്കാൻ നിങ്ങളെ ഏവരെയും ഹൃദയപൂർവ്വം ക്ഷണിക്കുന്നു. ശ്രീ ധൂമാവതി ദൈവത്തിന്റെ അനുഗ്രഹം തേടാം.">
+                    You are cordially invited to witness this once-in-a-lifetime divine celebration. Let's join together
+                    and seek the blessings of Shree Dhoomavathi Daiva.
+                </p>
+            </div>
+        </div>
+    </section>
+
     <!-- ====== LOCATION & MAP ====== -->
     <section id="location" class="relative-z section-pad" style="padding-top: 2rem;">
         <div class="container text-center">
@@ -509,27 +536,7 @@
         </div>
     </section>
 
-    <!-- ====== FINAL INVITATION ====== -->
-    <section id="final-invite" class="final-invite-section relative-z section-pad">
-        <div class="container text-center">
-            <div class="muga-wrap reveal-card">
-                <img src="assets/muga.jpeg" alt="Shree Dhoomavathi Muga" class="muga-img">
-                <div class="muga-overlay"></div>
-            </div>
 
-            <div class="mt-5 reveal-card">
-                <h2 class="section-heading" data-en="Heartfelt Invitation" data-kn="ಹಾರ್ದಿಕ ಸುಸ್ವಾಗತ"
-                    data-ml="ഹൃദ്യമായ സ്വാഗതം">Heartfelt Invitation</h2>
-                <p class="history-text mt-3 mx-auto" style="max-width: 800px;"
-                    data-en="You are cordially invited to witness this once-in-a-lifetime divine celebration. Let's join together and seek the blessings of Shree Dhoomavathi Daiva."
-                    data-kn="ಈ ಪುಣ್ಯ ಕಾಲದ ಸಂಭ್ರಮಕ್ಕೆ ನೀವೆಲ್ಲರೂ ಆಮಂತ್ರಿತರು. ಬನ್ನಿ, ಶ್ರೀ ಧೂಮಾವತಿ ದೈವದ ಕೃಪೆಗೆ ಪಾತ್ರರಾಗೋಣ."
-                    data-ml="ഈ പുണ്യമുഹൂർത്തിന് സാക്ഷ്യം വഹിക്കാൻ നിങ്ങളെ ഏവരെയും ഹൃദയപൂർവ്വം ക്ഷണിക്കുന്നു. ശ്രീ ധൂമാവതി ദൈവത്തിന്റെ അനുഗ്രഹം തേടാം.">
-                    You are cordially invited to witness this once-in-a-lifetime divine celebration. Let's join together
-                    and seek the blessings of Shree Dhoomavathi Daiva.
-                </p>
-            </div>
-        </div>
-    </section>
 
     <!-- ====== FOOTER ====== -->
     <footer class="footer-contact relative-z">
@@ -558,7 +565,7 @@
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=1.1"></script>
 </body>
 
 </html>

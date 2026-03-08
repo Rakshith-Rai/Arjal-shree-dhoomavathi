@@ -1,3 +1,20 @@
+// --- PROTECTION: Disable Selection, Copy, Right-click, Drag ---
+document.addEventListener('contextmenu', (e) => e.preventDefault());
+document.addEventListener('copy', (e) => e.preventDefault());
+document.addEventListener('cut', (e) => e.preventDefault());
+document.addEventListener('dragstart', (e) => e.preventDefault());
+
+document.addEventListener('keydown', (e) => {
+    // Prevent Ctrl+C, Ctrl+V, Ctrl+X, Ctrl+U, Ctrl+S, Ctrl+P, F12
+    if (
+        (e.ctrlKey && (e.key === 'c' || e.key === 'v' || e.key === 'x' || e.key === 'u' || e.key === 's' || e.key === 'p')) ||
+        (e.ctrlKey && e.shiftKey && (e.key === 'I' || e.key === 'J' || e.key === 'C')) ||
+        e.key === 'F12'
+    ) {
+        e.preventDefault();
+    }
+});
+
 document.addEventListener("DOMContentLoaded", () => {
 
     // --- Mobile Navigation Toggle ---
@@ -247,6 +264,8 @@ document.addEventListener("DOMContentLoaded", () => {
                 openLightbox(img.src);
             });
         });
+
+
 
         closeBtn.addEventListener('click', () => {
             lightbox.style.display = 'none';

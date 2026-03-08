@@ -9,10 +9,26 @@
     --parchment-dark: #e1c07f;
 }
 
+/* GLOBAL PROTECTION: No selection, No I-beam */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    -webkit-user-select: none !important;
+    -moz-user-select: none !important;
+    -ms-user-select: none !important;
+    user-select: none !important;
+    -webkit-tap-highlight-color: transparent !important;
+}
+
+::selection {
+    background: transparent !important;
+    color: inherit !important;
+}
+
+::-moz-selection {
+    background: transparent !important;
+    color: inherit !important;
 }
 
 html {
@@ -25,6 +41,35 @@ body {
     font-family: 'Outfit', sans-serif;
     overflow-x: hidden;
     line-height: 1.6;
+    cursor: default !important;
+}
+
+/* Ensure text elements don't show I-beam */
+p,
+h1,
+h2,
+h3,
+h4,
+span,
+li,
+div {
+    cursor: default !important;
+}
+
+/* Restore pointer for interactive elements */
+a,
+button,
+.gallery-item,
+.mini-item,
+.close-btn,
+.prev,
+.next,
+.lang-btn,
+.nav-link,
+.hamburger,
+.scroll-indicator,
+i {
+    cursor: pointer !important;
 }
 
 /* TYPOGRAPHY */
@@ -978,15 +1023,17 @@ h4,
 .lightbox {
     display: none;
     position: fixed;
-    z-index: 9999;
-    padding-top: 60px;
+    z-index: 100000 !important;
+    /* Extremely high to overrule everything */
+    padding-top: 80px;
+    /* Space for the top nav buttons */
     left: 0;
     top: 0;
     width: 100%;
     height: 100%;
     overflow: auto;
-    background-color: rgba(20, 2, 2, 0.95);
-    backdrop-filter: blur(10px);
+    background-color: rgba(15, 1, 1, 0.98);
+    backdrop-filter: blur(15px);
 }
 
 .lightbox-content {
@@ -1012,15 +1059,32 @@ h4,
     font-family: 'Outfit';
 }
 
+.lightbox-nav-top {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: flex-end;
+    /* Align X to the right */
+    align-items: center;
+    padding: 20px 30px;
+    z-index: 100001;
+    pointer-events: none;
+    /* Allow clicks to pass through to the lightbox background if needed, but not on children */
+}
+
 .close-btn {
-    position: absolute;
-    top: 20px;
-    right: 35px;
-    color: #f1f1f1;
-    font-size: 40px;
-    font-weight: bold;
-    transition: 0.3s;
+    pointer-events: auto;
+    /* Enable clicks on the X */
+    color: #fff;
+    font-size: 50px;
+    font-weight: 300;
+    /* Thinner X looks more premium */
     cursor: pointer;
+    line-height: 1;
+    transition: 0.3s;
+    text-shadow: 0 0 20px rgba(0, 0, 0, 0.8);
 }
 
 .close-btn:hover,
@@ -1605,12 +1669,25 @@ h4,
 
     .lightbox-content {
         max-width: 95%;
+        margin-top: 40px;
+    }
+
+    .lightbox-back-btn span {
+        display: inline;
+        /* Ensure text is visible on mobile */
+    }
+
+    .close-btn {
+        font-size: 45px;
+        /* Larger hit area */
     }
 
     .prev,
     .next {
         font-size: 20px;
-        padding: 5px;
+        padding: 10px;
+        background: rgba(0, 0, 0, 0.5);
+        border-radius: 50%;
     }
 }
 
